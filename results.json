@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:12:00+00:00",
+ "updated": "2026-12-07T20:06:00+00:00",
  "source": "lotteryguru.com",
  "draws": [
   {
@@ -1095,11 +1095,16 @@
   {
    "date": "2026-12-07",
    "draw": "Midday",
-   "number": 2
+   "number": 1
   },
   {
    "date": "2026-12-07",
    "draw": "Midafternoon",
+   "number": 1
+  },
+  {
+   "date": "2026-12-07",
+   "draw": "Drivetime",
    "number": 1
   }
  ]
